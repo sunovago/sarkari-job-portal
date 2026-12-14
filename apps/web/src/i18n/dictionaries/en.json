@@ -1,0 +1,605 @@
+{
+  "common": {
+    "brandName": "Sarkari Job Portal",
+    "brandTagline": "Independent Exam & Recruitment Information Platform",
+    "home": "Home",
+    "search": "Search",
+    "loading": "Loading...",
+    "errorTitle": "Something went wrong",
+    "errorDescription": "An unexpected error occurred while processing your request.",
+    "offlineTitle": "Network connection unavailable",
+    "offlineDescription": "Unable to load data. Please check your internet connection and try again.",
+    "notFoundTitle": "Page not found",
+    "notFoundDescription": "The page you are looking for is unavailable or may have been moved.",
+    "goHome": "Go to homepage",
+    "retry": "Try again",
+    "skipToContent": "Skip to main content",
+    "menu": "Menu",
+    "closeMenu": "Close menu",
+    "switchLanguage": "Switch language",
+    "toggleTheme": "Toggle theme",
+    "lightMode": "Light mode",
+    "darkMode": "Dark mode",
+    "backToTop": "Back to top",
+    "viewAll": "View all",
+    "viewDetails": "View details",
+    "viewResult": "View result",
+    "download": "Download",
+    "officialLink": "Official link",
+    "breadcrumbLabel": "Breadcrumb navigation",
+    "paginationLabel": "Pagination navigation",
+    "previousPage": "Previous",
+    "nextPage": "Next",
+    "advertisementSlot": "Advertisement Space (Reserved for future phase)"
+  },
+  "announcement": {
+    "badge": "Notice",
+    "text": "This is an independent private education and recruitment information portal. Always verify details on the official issuing authority website before applying."
+  },
+  "nav": {
+    "primaryLabel": "Primary navigation",
+    "mobileLabel": "Mobile navigation",
+    "home": "Home",
+    "latestJobs": "Latest Jobs",
+    "results": "Results",
+    "admitCards": "Admit Cards",
+    "answerKeys": "Answer Keys",
+    "categories": "Categories",
+    "updates": "Important Updates"
+  },
+  "hero": {
+    "badge": "Independent Information Platform • Hindi & English",
+    "title": "Trusted Updates for Government Recruitment, Results, Admit Cards & Answer Keys",
+    "subtitle": "Verified examination and recruitment information across SSC, Railways, Banking, UPSC, State Government, Police, and Teaching exams.",
+    "searchLabel": "Search recruitment, results, or exams",
+    "searchPlaceholder": "e.g. SSC CGL, Railway Group D, UPSC, Admit Card...",
+    "searchButton": "Search",
+    "clearSearch": "Clear search",
+    "searchLoading": "Searching...",
+    "searchEmpty": "No records matched your search query.",
+    "searchPendingApi": "Search integration activates in Phase 5. No backend search results are available yet.",
+    "searchError": "An error occurred while searching. Please try again."
+  },
+  "quickNav": {
+    "sectionTitle": "Quick Navigation",
+    "latestJobsDesc": "Latest central and state government recruitment notices",
+    "resultsDesc": "Declared exam results, merit lists, and cut-offs",
+    "admitCardsDesc": "Upcoming examination admit cards and exam dates",
+    "answerKeysDesc": "Provisional and final official answer keys"
+  },
+  "jobs": {
+    "sectionTitle": "Latest Government Jobs",
+    "sectionDescription": "Verified recruitment notifications and application timelines",
+    "emptyTitle": "No job notifications are available yet.",
+    "emptyDescription": "The recruitment publishing database will be integrated in Phase 3. Verified notifications will appear here once published.",
+    "departmentLabel": "Department",
+    "vacanciesLabel": "Vacancies",
+    "startDateLabel": "Apply From",
+    "lastDateLabel": "Last Date",
+    "publishedLabel": "Published",
+    "status": {
+      "active": "Active",
+      "upcoming": "Upcoming",
+      "closing_soon": "Closing Soon",
+      "closed": "Closed"
+    }
+  },
+  "results": {
+    "sectionTitle": "Latest Results",
+    "sectionDescription": "Examination results declared by boards and commissions",
+    "emptyTitle": "No exam results are available yet.",
+    "emptyDescription": "Results publishing integration will be added in Phase 4.",
+    "departmentLabel": "Department / Board",
+    "publishedLabel": "Published",
+    "status": {
+      "declared": "Declared",
+      "updated": "Updated",
+      "revised": "Revised"
+    }
+  },
+  "admitCards": {
+    "sectionTitle": "Admit Cards",
+    "sectionDescription": "Exam center schedules and admit card download notices",
+    "emptyTitle": "No admit cards are available yet.",
+    "emptyDescription": "Admit card publishing integration will be added in Phase 4.",
+    "authorityLabel": "Issuing Authority",
+    "examDateLabel": "Exam Date",
+    "publishedLabel": "Published"
+  },
+  "answerKeys": {
+    "sectionTitle": "Answer Keys",
+    "sectionDescription": "Provisional and final official answer key notices",
+    "emptyTitle": "No answer keys are available yet.",
+    "emptyDescription": "Answer key publishing integration will be added in Phase 4.",
+    "typeLabel": "Type",
+    "publishedLabel": "Published",
+    "types": {
+      "provisional": "Provisional",
+      "final": "Final"
+    }
+  },
+  "categories": {
+    "sectionTitle": "Popular Categories",
+    "sectionDescription": "Browse recruitment and exam updates by sector",
+    "exploreLabel": "Explore category",
+    "items": {
+      "ssc": {
+        "name": "SSC",
+        "description": "CGL, CHSL, MTS, GD and Staff Selection Commission exams"
+      },
+      "railway": {
+        "name": "Railway (RRB)",
+        "description": "NTPC, Group D, ALP, Technician and RPF recruitments"
+      },
+      "banking": {
+        "name": "Banking",
+        "description": "IBPS, SBI, RBI and Regional Rural Bank exams"
+      },
+      "upsc": {
+        "name": "UPSC",
+        "description": "Civil Services, NDA, CDS, CAPF and Engineering Services"
+      },
+      "stateGovt": {
+        "name": "State Government",
+        "description": "UP, Bihar, Rajasthan, MP, Delhi and state PSC notices"
+      },
+      "police": {
+        "name": "Police",
+        "description": "Constable, Sub-Inspector and state police forces"
+      },
+      "teaching": {
+        "name": "Teaching",
+        "description": "CTET, TET, KVS, NVS, TGT, PGT and Assistant Professor"
+      },
+      "defence": {
+        "name": "Defence",
+        "description": "Agniveer, Indian Army, Navy, Air Force and Coast Guard"
+      }
+    }
+  },
+  "importantInfo": {
+    "sectionTitle": "Important Information & Updates",
+    "sectionDescription": "Examination calendars, recruitment notices, and official guidance",
+    "emptyTitle": "No additional notices have been published yet.",
+    "blocks": {
+      "examUpdates": "Examination Updates",
+      "recruitmentNotices": "Recruitment Notices",
+      "announcements": "Important Announcements",
+      "officialInfo": "Official Information"
+    }
+  },
+  "sidebar": {
+    "popularCategoriesTitle": "Popular Categories",
+    "importantLinksTitle": "Important Quick Links",
+    "links": {
+      "latestNotifications": "Latest Job Notifications",
+      "declaredResults": "Declared Exam Results",
+      "upcomingAdmitCards": "Upcoming Admit Cards",
+      "officialAnswerKeys": "Official Answer Keys",
+      "disclaimerNote": "Application Verification Guidelines"
+    }
+  },
+  "footer": {
+    "aboutTitle": "About Website",
+    "aboutText": "An independent private education and employment information portal built to help candidates access verified central and state examination updates in Hindi and English.",
+    "importantLinksTitle": "Important Links",
+    "categoriesTitle": "Job Categories",
+    "legalContactTitle": "Contact & Policies",
+    "contactLabel": "Contact Email",
+    "privacyPolicy": "Privacy Policy",
+    "termsConditions": "Terms & Conditions",
+    "disclaimerTitle": "Disclaimer",
+    "disclaimer": "This is not an official government website and is not affiliated with any government ministry, commission, or recruitment board. All notifications and application links reference their genuine issuing authorities. Always verify details on the official authority website before applying.",
+    "copyright": "© 2026 Sarkari Job Portal. All rights reserved."
+  },
+  "seo": {
+    "homeTitle": "Government Jobs, Results, Admit Cards & Answer Keys",
+    "homeDescription": "Independent bilingual information portal for SSC, Railway, Banking, UPSC, State Government, Police, and Teaching exam updates."
+  },
+  "jobsModule": {
+    "latestPageTitle": "Latest Government Jobs",
+    "latestPageDescription": "Recently published and updated government recruitment notifications.",
+    "allJobsPageTitle": "All Government Jobs",
+    "allJobsPageDescription": "Browse all recruitment notifications by department, qualification, category, and application status.",
+    "totalResultsLabel": "Total results",
+    "resultsPerPageLabel": "Results per page",
+    "searchLabel": "Search jobs",
+    "searchPlaceholder": "Search by job title, department, organization, or board...",
+    "searchButton": "Search",
+    "clearSearch": "Clear search",
+    "filtersTitle": "Filters",
+    "openFilters": "Open filters",
+    "closeFilters": "Close filters",
+    "applyFilters": "Apply filters",
+    "clearFilters": "Clear filters",
+    "allOption": "All",
+    "filterLabels": {
+      "category": "Job Category",
+      "qualification": "Qualification",
+      "state": "State / Location",
+      "department": "Department",
+      "employmentType": "Employment Type",
+      "status": "Application Status"
+    },
+    "sortLabel": "Sort by",
+    "sortOptions": {
+      "last_updated": "Latest updated",
+      "application_end_date": "Application closing date",
+      "application_start_date": "Application opening date",
+      "title": "Alphabetical (A-Z)"
+    },
+    "statuses": {
+      "UPCOMING": "Upcoming",
+      "APPLICATION_OPEN": "Application Open",
+      "APPLICATION_CLOSED": "Application Closed",
+      "EXAM_SCHEDULED": "Exam Scheduled",
+      "RESULT_DECLARED": "Result Declared",
+      "ARCHIVED": "Archived"
+    },
+    "categories": {
+      "SSC": "SSC",
+      "RAILWAY": "Railway",
+      "BANKING": "Banking",
+      "UPSC": "UPSC",
+      "STATE_GOVT": "State Govt",
+      "POLICE": "Police",
+      "TEACHING": "Teaching",
+      "DEFENCE": "Defence",
+      "OTHER": "Other"
+    },
+    "employmentTypes": {
+      "PERMANENT": "Permanent",
+      "CONTRACT": "Contractual",
+      "APPRENTICE": "Apprentice",
+      "DEPUTATION": "Deputation",
+      "OTHER": "Other"
+    },
+    "card": {
+      "organization": "Organization",
+      "department": "Department",
+      "board": "Recruitment Board",
+      "category": "Category",
+      "vacancies": "Total Vacancies",
+      "qualification": "Qualification",
+      "lastDate": "Last Date to Apply",
+      "lastUpdated": "Last Updated",
+      "viewDetails": "View Details"
+    },
+    "emptyState": {
+      "title": "No published jobs are available yet.",
+      "description": "Recruitment notifications will appear here once the backend jobs database is integrated. You may also adjust your search or filters."
+    },
+    "unavailableState": {
+      "title": "Jobs data service is not available yet.",
+      "description": "The recruitment API endpoint is not active or is temporarily unreachable. Please try again later."
+    },
+    "errorState": {
+      "title": "Unable to load job listings",
+      "description": "An error occurred while fetching recruitment listings from the server. Please try again."
+    },
+    "detail": {
+      "notFoundTitle": "Job notification not found",
+      "notFoundDescription": "The requested recruitment page is unavailable or may have been removed.",
+      "backToJobs": "Back to all jobs",
+      "overviewTitle": "Recruitment Overview",
+      "importantDatesTitle": "Important Dates",
+      "dates": {
+        "notificationDate": "Notification Release Date",
+        "applicationStartDate": "Application Starts",
+        "applicationEndDate": "Last Date to Apply",
+        "feePaymentLastDate": "Fee Payment Deadline",
+        "correctionWindow": "Correction Window",
+        "admitCardDate": "Admit Card Date",
+        "examDate": "Exam Date"
+      },
+      "feeTitle": "Application Fee",
+      "feeCategory": "Category",
+      "feeAmount": "Fee",
+      "feeNotes": "Notes",
+      "feeWaived": "Nil / Exempted",
+      "feePaymentModes": "Payment Modes",
+      "ageLimitTitle": "Age Limit",
+      "minimumAge": "Minimum Age",
+      "maximumAge": "Maximum Age",
+      "ageCalculationDate": "Age Calculation Date",
+      "ageRelaxation": "Age Relaxation",
+      "yearsUnit": "years",
+      "vacancyTitle": "Vacancy Details",
+      "vacancyColumns": {
+        "label": "Post / Category",
+        "total": "Total",
+        "general": "General",
+        "obc": "OBC",
+        "ews": "EWS",
+        "sc": "SC",
+        "st": "ST",
+        "pwd": "PwD",
+        "female": "Female"
+      },
+      "eligibilityTitle": "Eligibility Criteria",
+      "eligibilityLabels": {
+        "educationalQualification": "Educational Qualification",
+        "requiredDegree": "Required Degree",
+        "subjectRequirements": "Subject Requirements",
+        "technicalQualification": "Technical Qualification",
+        "experience": "Experience",
+        "nationality": "Nationality",
+        "otherConditions": "Other Conditions"
+      },
+      "selectionProcessTitle": "Selection Process",
+      "examPatternTitle": "Exam Pattern",
+      "examPatternColumns": {
+        "stage": "Stage",
+        "subject": "Subject",
+        "questions": "Questions",
+        "maxMarks": "Max Marks",
+        "duration": "Duration",
+        "negativeMarking": "Negative Marking"
+      },
+      "syllabusTitle": "Syllabus",
+      "syllabusPdfLabel": "Official Syllabus PDF",
+      "requiredDocumentsTitle": "Required Documents",
+      "importantLinksTitle": "Important Links",
+      "externalLinkNote": "External official website link",
+      "links": {
+        "officialNotification": "Official Notification",
+        "applyOnline": "Apply Online",
+        "officialWebsite": "Official Website",
+        "officialSyllabus": "Official Syllabus",
+        "unavailable": "Link unavailable"
+      },
+      "instructionsTitle": "Important Instructions",
+      "relatedJobsTitle": "Related Jobs",
+      "relatedJobsEmpty": "No related jobs are available right now.",
+      "shareTitle": "Share Job",
+      "shareCopy": "Copy Link",
+      "shareCopied": "Link copied!",
+      "shareWhatsApp": "WhatsApp",
+      "shareTelegram": "Telegram",
+      "shareNative": "Share"
+    }
+  },
+  "examCommon": {
+    "searchLabel": "Search examination or organization",
+    "searchPlaceholder": "Search by exam name, organization, or board...",
+    "sortOptions": {
+      "published_newest": "Latest published",
+      "published_oldest": "Oldest published",
+      "title_asc": "Examination name (A-Z)"
+    },
+    "filterLabels": {
+      "category": "Exam Category",
+      "organization": "Organization / Board",
+      "state": "State",
+      "year": "Exam Year",
+      "type": "Type",
+      "status": "Status"
+    },
+    "relatedTitle": "Related Examination Information",
+    "relatedModules": {
+      "job": "Recruitment Notification",
+      "result": "Exam Result",
+      "admit_card": "Admit Card",
+      "answer_key": "Answer Key"
+    },
+    "serviceUnavailableTitle": "Examination data service is not available yet.",
+    "serviceUnavailableDesc": "The backend API endpoint is not active or is temporarily unreachable. Please try again later.",
+    "loadErrorTitle": "Unable to load records",
+    "loadErrorDesc": "An error occurred while fetching data from the server. Please try again."
+  },
+  "resultsModule": {
+    "pageTitle": "Latest Exam Results",
+    "pageDescription": "Official examination results, merit lists, score cards, and cut-off marks declared by boards and commissions.",
+    "emptyTitle": "No exam results are available yet.",
+    "emptyDescription": "Published examination results will appear here once the backend results database is integrated.",
+    "notFoundTitle": "Exam result not found",
+    "notFoundDescription": "The requested result page is unavailable.",
+    "backToList": "Back to all results",
+    "card": {
+      "examYear": "Exam Year",
+      "stage": "Stage",
+      "resultType": "Result Type",
+      "publishedAt": "Published Date",
+      "lastUpdated": "Last Updated",
+      "checkResult": "Check Result",
+      "viewDetails": "View Details"
+    },
+    "statuses": {
+      "UPCOMING": "Upcoming",
+      "DECLARED": "Result Declared",
+      "UPDATED": "Updated",
+      "REVISED": "Revised",
+      "ARCHIVED": "Archived"
+    },
+    "types": {
+      "WRITTEN_RESULT": "Written Examination Result",
+      "PRELIMINARY_RESULT": "Preliminary Result",
+      "MAINS_RESULT": "Main Examination Result",
+      "FINAL_RESULT": "Final Result",
+      "MERIT_LIST": "Merit List",
+      "CUTOFF_MARKS": "Cut-off Marks",
+      "SCORE_CARD": "Score Card",
+      "DV_LIST": "Document Verification List",
+      "SELECTION_LIST": "Selection List"
+    },
+    "detail": {
+      "examInfoTitle": "Examination Information",
+      "summaryTitle": "Result Summary",
+      "importantDatesTitle": "Important Dates",
+      "examDate": "Examination Date",
+      "declarationDate": "Result Declaration Date",
+      "scoreCardDate": "Score Card Date",
+      "dvDate": "Document Verification Date",
+      "accessInstructionsTitle": "Result Access Instructions",
+      "cutoffTitle": "Category-wise Cut-off Marks",
+      "cutoffCategory": "Category",
+      "cutoffMarks": "Cut-off Marks",
+      "cutoffStage": "Stage",
+      "cutoffNotes": "Notes",
+      "meritAndDocsTitle": "Merit List & Official Documents",
+      "scoreCardTitle": "Score Card",
+      "importantLinksTitle": "Important Links",
+      "links": {
+        "checkResult": "Check Result",
+        "meritList": "Download Merit List",
+        "cutoffPdf": "Download Cut-off PDF",
+        "scoreCard": "View Score Card",
+        "officialWebsite": "Official Website",
+        "officialNotification": "Official Notification"
+      }
+    }
+  },
+  "admitCardsModule": {
+    "pageTitle": "Latest Admit Cards",
+    "pageDescription": "Upcoming examination admit cards, exam dates, and exam city intimation notices.",
+    "emptyTitle": "No admit cards are available yet.",
+    "emptyDescription": "Admit card notices will appear here once the backend database is integrated.",
+    "notFoundTitle": "Admit card not found",
+    "notFoundDescription": "The requested admit card page is unavailable.",
+    "backToList": "Back to all admit cards",
+    "card": {
+      "examYear": "Exam Year",
+      "releaseDate": "Release Date",
+      "examDate": "Examination Date",
+      "download": "Download Admit Card",
+      "viewDetails": "View Details"
+    },
+    "statuses": {
+      "UPCOMING": "Upcoming",
+      "RELEASED": "Admit Card Released",
+      "DOWNLOAD_AVAILABLE": "Download Available",
+      "EXAM_COMPLETED": "Exam Completed",
+      "ARCHIVED": "Archived"
+    },
+    "detail": {
+      "examInfoTitle": "Examination Information",
+      "importantDatesTitle": "Important Dates & Timings",
+      "applicationDate": "Application Date",
+      "releaseDate": "Admit Card Release Date",
+      "examDate": "Examination Date",
+      "shiftDetails": "Shift Timing",
+      "reportingTime": "Reporting Time",
+      "downloadSectionTitle": "Admit Card Download (Official External Link)",
+      "requiredLoginLabel": "Required Details on Official Portal",
+      "officialPortalDisclaimer": "This portal never collects candidate login credentials. Download your admit card only from the official issuing authority website.",
+      "printedDetailsTitle": "Details Printed on Admit Card to Verify",
+      "instructionsTitle": "Important Examination Instructions",
+      "importantLinksTitle": "Important Links",
+      "links": {
+        "downloadAdmitCard": "Download Admit Card",
+        "examCity": "Exam City Intimation",
+        "officialNotification": "Official Notification",
+        "officialWebsite": "Official Website"
+      }
+    }
+  },
+  "answerKeysModule": {
+    "pageTitle": "Latest Answer Keys",
+    "pageDescription": "Official provisional and final answer keys, master question papers, and objection notices.",
+    "emptyTitle": "No answer keys are available yet.",
+    "emptyDescription": "Answer key notices will appear here once the backend database is integrated.",
+    "notFoundTitle": "Answer key not found",
+    "notFoundDescription": "The requested answer key page is unavailable.",
+    "backToList": "Back to all answer keys",
+    "card": {
+      "examYear": "Exam Year",
+      "stage": "Stage",
+      "publishedAt": "Published Date",
+      "objectionDeadline": "Objection Deadline",
+      "download": "Download Answer Key",
+      "viewDetails": "View Details"
+    },
+    "types": {
+      "PROVISIONAL": "Provisional Answer Key",
+      "FINAL": "Final Answer Key",
+      "MASTER_QUESTION_PAPER": "Master Question Paper",
+      "QUESTION_PAPER_WITH_KEY": "Question Paper with Answer Key",
+      "RESPONSE_SHEET": "Response Sheet",
+      "REVISED": "Revised Answer Key"
+    },
+    "statuses": {
+      "UPCOMING": "Upcoming",
+      "PROVISIONAL_RELEASED": "Provisional Released",
+      "OBJECTION_WINDOW_OPEN": "Objection Window Open",
+      "FINAL_RELEASED": "Final Released",
+      "ARCHIVED": "Archived"
+    },
+    "detail": {
+      "examInfoTitle": "Examination & Answer Key Information",
+      "paperSetsLabel": "Available Paper Sets",
+      "importantDatesTitle": "Important Dates",
+      "examDate": "Examination Date",
+      "provisionalDate": "Provisional Release Date",
+      "objectionStart": "Objection Start Date",
+      "objectionEnd": "Objection Deadline",
+      "finalDate": "Final Answer Key Date",
+      "documentsTitle": "Official Document Downloads",
+      "answerKeyDocs": "Answer Key Documents",
+      "questionPaperDocs": "Question Paper Documents",
+      "responseSheetLabel": "Response Sheet",
+      "objectionTitle": "Objection Process",
+      "objectionFeeLabel": "Objection Fee",
+      "objectionDocsLabel": "Required Supporting Documents",
+      "raiseObjection": "Raise Objection",
+      "instructionsTitle": "Important Instructions",
+      "importantLinksTitle": "Important Links"
+    }
+  },
+  "categoriesModule": {
+    "allCategories": "All Categories",
+    "qualificationPageTitle": "Jobs by Qualification",
+    "qualificationPageDescription": "Explore government recruitment categories organized by educational and technical qualifications.",
+    "stateJobsPageTitle": "Jobs by State",
+    "stateJobsPageDescription": "Browse central and state-level government recruitment categories across India.",
+    "departmentsPageTitle": "Jobs by Department",
+    "departmentsPageDescription": "Browse recruitment categories across major government departments and PSUs.",
+    "examsPageTitle": "Examination Categories",
+    "examsPageDescription": "Explore notifications, results, admit cards, and answer keys by competitive examination.",
+    "employmentTypesTitle": "Browse by Employment Type",
+    "relatedCategoriesTitle": "Related Categories",
+    "subCategoriesTitle": "Sub-categories",
+    "parentCategoryLabel": "Parent Category",
+    "browseCategory": "Browse category",
+    "categoryEmptyContentTitle": "No published records are available in this category yet.",
+    "categoryEmptyContentDescription": "Verified jobs, results, admit cards, and answer keys for this category will appear here once backend integration is complete.",
+    "notFoundTitle": "Category not found",
+    "notFoundDescription": "The requested category is unavailable.",
+    "backToAll": "Back to all categories"
+  },
+  "searchModule": {
+    "pageTitle": "Advanced Search",
+    "pageDescription": "Search across government jobs, exam results, admit cards, and answer keys in one place.",
+    "resultsHeading": "Search Results",
+    "searchLabel": "Search portal",
+    "searchPlaceholder": "Enter job title, exam name, department, organization, or keyword...",
+    "searchButton": "Search",
+    "clearButton": "Clear",
+    "suggestionsLabel": "Quick category suggestions",
+    "suggestionsNote": "Jump directly to a category:",
+    "tabs": {
+      "all": "All",
+      "jobs": "Jobs",
+      "results": "Results",
+      "admit_cards": "Admit Cards",
+      "answer_keys": "Answer Keys"
+    },
+    "filtersTitle": "Filters",
+    "activeFiltersLabel": "Active filters",
+    "removeFilter": "Remove Filter",
+    "clearAllFilters": "Clear All Filters",
+    "sortLabel": "Sort by",
+    "sortOptions": {
+      "relevance": "Relevance",
+      "published_newest": "Latest First",
+      "published_oldest": "Oldest First",
+      "title": "Title (A-Z)"
+    },
+    "noResultsTitle": "No Results Found",
+    "noResultsDescription": "No records matched your query or selected filters. Try adjusting your keywords or clearing filters.",
+    "unavailableTitle": "Search service is not available yet",
+    "unavailableDescription": "The global search API activates once backend search integration is complete. Meanwhile, you can browse by category.",
+    "errorTitle": "Search error",
+    "errorDescription": "An error occurred while executing your search. Please try again.",
+    "suggestedCategoriesTitle": "Suggested Categories"
+  }
+}

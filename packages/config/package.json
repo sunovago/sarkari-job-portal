@@ -1,0 +1,9 @@
+{
+  "name": "@sarkari/config",
+  "version": "0.1.0",
+  "private": true,
+  "exports": {
+    "./tsconfig.base.json": "./tsconfig.base.json",
+    "./prettier.json": "./prettier.json"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "sarkari-job-portal",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Enterprise Government Jobs, Recruitment, Results, Admit Cards & Education Information Portal",
+  "packageManager": "pnpm@11.22.0",
+  "scripts": {
+    "dev:web": "pnpm --filter @sarkari/web dev",
+    "build:web": "pnpm --filter @sarkari/web build",
+    "lint:web": "pnpm --filter @sarkari/web lint",
+    "typecheck:web": "pnpm --filter @sarkari/web typecheck",
+    "test:web": "pnpm --filter @sarkari/web test",
+    "format": "prettier --write \"apps/web/src/**/*.{ts,tsx,css}\" \"packages/**/*.{ts,tsx,json}\"",
+    "format:check": "prettier --check \"apps/web/src/**/*.{ts,tsx,css}\" \"packages/**/*.{ts,tsx,json}\""
+  }
+}

@@ -1,0 +1,605 @@
+{
+  "common": {
+    "brandName": "रोज़गार सूचना पोर्टल",
+    "brandTagline": "स्वतंत्र परीक्षा एवं भर्ती सूचना मंच",
+    "home": "होम",
+    "search": "खोजें",
+    "loading": "लोड हो रहा है...",
+    "errorTitle": "कुछ गलत हो गया",
+    "errorDescription": "अनुरोध संसाधित करते समय एक अप्रत्याशित त्रुटि हुई।",
+    "offlineTitle": "नेटवर्क कनेक्शन अनुपलब्ध",
+    "offlineDescription": "डेटा लोड नहीं किया जा सका। कृपया अपना इंटरनेट कनेक्शन जांचें और पुनः प्रयास करें।",
+    "notFoundTitle": "पृष्ठ नहीं मिला",
+    "notFoundDescription": "आप जिस पृष्ठ को खोज रहे हैं वह उपलब्ध नहीं है या स्थानांतरित हो गया है।",
+    "goHome": "होम पेज पर जाएं",
+    "retry": "पुनः प्रयास करें",
+    "skipToContent": "मुख्य सामग्री पर जाएं",
+    "menu": "मेनू",
+    "closeMenu": "मेनू बंद करें",
+    "switchLanguage": "भाषा बदलें",
+    "toggleTheme": "थीम बदलें",
+    "lightMode": "लाइट मोड",
+    "darkMode": "डार्क मोड",
+    "backToTop": "ऊपर जाएं",
+    "viewAll": "सभी देखें",
+    "viewDetails": "विवरण देखें",
+    "viewResult": "परिणाम देखें",
+    "download": "डाउनलोड करें",
+    "officialLink": "आधिकारिक लिंक",
+    "breadcrumbLabel": "ब्रेडक्रंब नेविगेशन",
+    "paginationLabel": "पृष्ठ नेविगेशन",
+    "previousPage": "पिछला",
+    "nextPage": "अगला",
+    "advertisementSlot": "विज्ञापन स्थान (भविष्य के चरण हेतु आरक्षित)"
+  },
+  "announcement": {
+    "badge": "सूचना",
+    "text": "यह एक स्वतंत्र निजी शिक्षा एवं भर्ती सूचना पोर्टल है। किसी भी आवेदन से पहले संबंधित आधिकारिक वेबसाइट पर विवरण अवश्य सत्यापित करें।"
+  },
+  "nav": {
+    "primaryLabel": "मुख्य नेविगेशन",
+    "mobileLabel": "मोबाइल नेविगेशन",
+    "home": "होम",
+    "latestJobs": "नवीनतम नौकरियां",
+    "results": "परिणाम",
+    "admitCards": "प्रवेश पत्र",
+    "answerKeys": "उत्तर कुंजी",
+    "categories": "श्रेणियां",
+    "updates": "महत्वपूर्ण अपडेट"
+  },
+  "hero": {
+    "badge": "स्वतंत्र सूचना मंच • हिन्दी और अंग्रेज़ी",
+    "title": "सरकारी भर्ती, परीक्षा परिणाम, प्रवेश पत्र और उत्तर कुंजी की विश्वसनीय जानकारी",
+    "subtitle": "SSC, रेलवे, बैंकिंग, UPSC, राज्य सरकार, पुलिस और शिक्षक भर्ती परीक्षाओं की सत्यापित सूचनाएं एक ही स्थान पर।",
+    "searchLabel": "भर्ती, परिणाम या परीक्षा खोजें",
+    "searchPlaceholder": "उदा. SSC CGL, Railway Group D, UPSC, प्रवेश पत्र...",
+    "searchButton": "खोजें",
+    "clearSearch": "खोज साफ़ करें",
+    "searchLoading": "खोजा जा रहा है...",
+    "searchEmpty": "आपकी खोज से मेल खाने वाली कोई प्रविष्टि नहीं मिली।",
+    "searchPendingApi": "खोज सेवा चरण 5 में सक्रिय होगी। अभी कोई बैकएंड खोज परिणाम उपलब्ध नहीं हैं।",
+    "searchError": "खोज करते समय त्रुटि हुई। कृपया पुनः प्रयास करें।"
+  },
+  "quickNav": {
+    "sectionTitle": "त्वरित नेविगेशन",
+    "latestJobsDesc": "केंद्र व राज्य सरकार की नवीनतम भर्ती अधिसूचनाएं",
+    "resultsDesc": "घोषित परीक्षा परिणाम, मेरिट सूची और कट-ऑफ",
+    "admitCardsDesc": "आगामी परीक्षाओं के प्रवेश पत्र और परीक्षा तिथियां",
+    "answerKeysDesc": "अनंतिम एवं अंतिम उत्तर कुंजी तथा प्रश्न पत्र"
+  },
+  "jobs": {
+    "sectionTitle": "नवीनतम सरकारी नौकरियां",
+    "sectionDescription": "सत्यापित भर्ती अधिसूचनाएं और आवेदन तिथियां",
+    "emptyTitle": "अभी कोई नौकरी अधिसूचना उपलब्ध नहीं है।",
+    "emptyDescription": "भर्ती प्रकाशन डेटाबेस चरण 3 में जोड़ा जाएगा। प्रकाशित होते ही सत्यापित अधिसूचनाएं यहां दिखेंगी।",
+    "departmentLabel": "विभाग",
+    "vacanciesLabel": "कुल पद",
+    "startDateLabel": "आवेदन प्रारंभ",
+    "lastDateLabel": "अंतिम तिथि",
+    "publishedLabel": "प्रकाशित",
+    "status": {
+      "active": "सक्रिय",
+      "upcoming": "आगामी",
+      "closing_soon": "अंतिम दिन निकट",
+      "closed": "समाप्त"
+    }
+  },
+  "results": {
+    "sectionTitle": "नवीनतम परीक्षा परिणाम",
+    "sectionDescription": "बोर्ड व आयोग द्वारा घोषित परीक्षा परिणाम",
+    "emptyTitle": "अभी कोई परीक्षा परिणाम उपलब्ध नहीं है।",
+    "emptyDescription": "परिणाम प्रकाशन एकीकरण चरण 4 में जोड़ा जाएगा।",
+    "departmentLabel": "विभाग / बोर्ड",
+    "publishedLabel": "घोषणा तिथि",
+    "status": {
+      "declared": "घोषित",
+      "updated": "अद्यतन",
+      "revised": "संशोधित"
+    }
+  },
+  "admitCards": {
+    "sectionTitle": "प्रवेश पत्र (Admit Cards)",
+    "sectionDescription": "परीक्षा केंद्र और प्रवेश पत्र डाउनलोड सूचनाएं",
+    "emptyTitle": "अभी कोई प्रवेश पत्र उपलब्ध नहीं है।",
+    "emptyDescription": "प्रवेश पत्र प्रकाशन एकीकरण चरण 4 में जोड़ा जाएगा।",
+    "authorityLabel": "जारीकर्ता प्राधिकरण",
+    "examDateLabel": "परीक्षा तिथि",
+    "publishedLabel": "प्रकाशन तिथि"
+  },
+  "answerKeys": {
+    "sectionTitle": "उत्तर कुंजी (Answer Keys)",
+    "sectionDescription": "अनंतिम और अंतिम उत्तर कुंजी सूचनाएं",
+    "emptyTitle": "अभी कोई उत्तर कुंजी उपलब्ध नहीं है।",
+    "emptyDescription": "उत्तर कुंजी एकीकरण चरण 4 में जोड़ा जाएगा।",
+    "typeLabel": "प्रकार",
+    "publishedLabel": "प्रकाशन तिथि",
+    "types": {
+      "provisional": "अनंतिम",
+      "final": "अंतिम"
+    }
+  },
+  "categories": {
+    "sectionTitle": "लोकप्रिय भर्ती श्रेणियां",
+    "sectionDescription": "प्रमुख परीक्षा क्षेत्रों के अनुसार ब्राउज़ करें",
+    "exploreLabel": "श्रेणी देखें",
+    "items": {
+      "ssc": {
+        "name": "SSC",
+        "description": "CGL, CHSL, MTS, GD और अन्य कर्मचारी चयन आयोग परीक्षाएं"
+      },
+      "railway": {
+        "name": "रेलवे (RRB)",
+        "description": "NTPC, ग्रुप D, ALP, तकनीशियन और RPF भर्तियां"
+      },
+      "banking": {
+        "name": "बैंकिंग",
+        "description": "IBPS, SBI, RBI और क्षेत्रीय ग्रामीण बैंक परीक्षाएं"
+      },
+      "upsc": {
+        "name": "UPSC",
+        "description": "सिविल सेवा, NDA, CDS, CAPF और इंजीनियरिंग सेवाएं"
+      },
+      "stateGovt": {
+        "name": "राज्य सरकार",
+        "description": "UP, बिहार, राजस्थान, MP, दिल्ली और अन्य राज्य भर्तियां"
+      },
+      "police": {
+        "name": "पुलिस भर्ती",
+        "description": "कांस्टेबल, सब-इंस्पेक्टर और राज्य पुलिस बल"
+      },
+      "teaching": {
+        "name": "शिक्षक भर्ती",
+        "description": "CTET, TET, KVS, NVS, TGT, PGT और सहायक प्रोफेसर"
+      },
+      "defence": {
+        "name": "रक्षा (Defence)",
+        "description": "अग्निवीर, भारतीय सेना, नौसेना, वायुसेना और तटरक्षक"
+      }
+    }
+  },
+  "importantInfo": {
+    "sectionTitle": "महत्वपूर्ण जानकारी एवं अपडेट",
+    "sectionDescription": "परीक्षा कैलेंडर, भर्ती सूचनाएं और आधिकारिक निर्देश",
+    "emptyTitle": "अभी कोई अतिरिक्त सूचना प्रकाशित नहीं है।",
+    "blocks": {
+      "examUpdates": "परीक्षा अपडेट",
+      "recruitmentNotices": "भर्ती सूचनाएं",
+      "announcements": "महत्वपूर्ण घोषणाएं",
+      "officialInfo": "आधिकारिक जानकारी"
+    }
+  },
+  "sidebar": {
+    "popularCategoriesTitle": "लोकप्रिय श्रेणियां",
+    "importantLinksTitle": "महत्वपूर्ण त्वरित लिंक",
+    "links": {
+      "latestNotifications": "नवीनतम भर्ती अधिसूचनाएं",
+      "declaredResults": "घोषित परीक्षा परिणाम",
+      "upcomingAdmitCards": "आगामी प्रवेश पत्र",
+      "officialAnswerKeys": "आधिकारिक उत्तर कुंजी",
+      "disclaimerNote": "आवेदन सत्यापन दिशानिर्देश"
+    }
+  },
+  "footer": {
+    "aboutTitle": "पोर्टल के बारे में",
+    "aboutText": "यह एक स्वतंत्र निजी शिक्षा एवं रोजगार सूचना पोर्टल है जो छात्रों और अभ्यर्थियों को केंद्र तथा राज्य स्तर की परीक्षाओं की सत्यापित जानकारी सरल भाषा में प्रदान करने के लिए बनाया गया है।",
+    "importantLinksTitle": "महत्वपूर्ण लिंक",
+    "categoriesTitle": "प्रमुख श्रेणियां",
+    "legalContactTitle": "संपर्क एवं नीतियां",
+    "contactLabel": "संपर्क ईमेल",
+    "privacyPolicy": "गोपनीयता नीति",
+    "termsConditions": "नियम एवं शर्तें",
+    "disclaimerTitle": "अस्वीकरण",
+    "disclaimer": "यह कोई आधिकारिक सरकारी वेबसाइट नहीं है और न ही किसी सरकारी मंत्रालय, आयोग या भर्ती बोर्ड से संबद्ध है। सभी अधिसूचनाएं और आवेदन लिंक संबंधित मूल सरकारी प्राधिकरणों का संदर्भ देते हैं। कृपया आवेदन करने से पहले आधिकारिक वेबसाइट पर विवरण की पुष्टि अवश्य करें।",
+    "copyright": "© 2026 रोज़गार सूचना पोर्टल। सर्वाधिकार सुरक्षित।"
+  },
+  "seo": {
+    "homeTitle": "सरकारी भर्ती, परीक्षा परिणाम, प्रवेश पत्र व उत्तर कुंजी",
+    "homeDescription": "SSC, रेलवे, बैंकिंग, UPSC, राज्य सरकार, पुलिस और शिक्षक भर्ती परीक्षाओं की द्विभाषी जानकारी के लिए स्वतंत्र सूचना पोर्टल।"
+  },
+  "jobsModule": {
+    "latestPageTitle": "नवीनतम सरकारी नौकरियां",
+    "latestPageDescription": "हाल ही में प्रकाशित और अद्यतन सरकारी भर्ती अधिसूचनाएं।",
+    "allJobsPageTitle": "सभी सरकारी नौकरियां",
+    "allJobsPageDescription": "विभाग, योग्यता, श्रेणी और आवेदन स्थिति के अनुसार सभी भर्ती अधिसूचनाएं ब्राउज़ करें।",
+    "totalResultsLabel": "कुल परिणाम",
+    "resultsPerPageLabel": "प्रति पृष्ठ परिणाम",
+    "searchLabel": "नौकरी खोजें",
+    "searchPlaceholder": "पद, विभाग, संगठन या भर्ती बोर्ड से खोजें...",
+    "searchButton": "खोजें",
+    "clearSearch": "खोज साफ़ करें",
+    "filtersTitle": "फ़िल्टर",
+    "openFilters": "फ़िल्टर खोलें",
+    "closeFilters": "फ़िल्टर बंद करें",
+    "applyFilters": "फ़िल्टर लागू करें",
+    "clearFilters": "फ़िल्टर साफ़ करें",
+    "allOption": "सभी",
+    "filterLabels": {
+      "category": "भर्ती श्रेणी",
+      "qualification": "शैक्षणिक योग्यता",
+      "state": "राज्य / स्थान",
+      "department": "विभाग",
+      "employmentType": "रोज़गार प्रकार",
+      "status": "आवेदन स्थिति"
+    },
+    "sortLabel": "क्रमबद्ध करें",
+    "sortOptions": {
+      "last_updated": "नवीनतम अपडेट",
+      "application_end_date": "आवेदन अंतिम तिथि",
+      "application_start_date": "आवेदन प्रारंभ तिथि",
+      "title": "वर्णमाला क्रम (A-Z)"
+    },
+    "statuses": {
+      "UPCOMING": "आगामी",
+      "APPLICATION_OPEN": "आवेदन खुले हैं",
+      "APPLICATION_CLOSED": "आवेदन बंद",
+      "EXAM_SCHEDULED": "परीक्षा निर्धारित",
+      "RESULT_DECLARED": "परिणाम घोषित",
+      "ARCHIVED": "संग्रहीत"
+    },
+    "categories": {
+      "SSC": "SSC",
+      "RAILWAY": "रेलवे",
+      "BANKING": "बैंकिंग",
+      "UPSC": "UPSC",
+      "STATE_GOVT": "राज्य सरकार",
+      "POLICE": "पुलिस",
+      "TEACHING": "शिक्षक",
+      "DEFENCE": "रक्षा",
+      "OTHER": "अन्य"
+    },
+    "employmentTypes": {
+      "PERMANENT": "स्थायी",
+      "CONTRACT": "संविदा",
+      "APPRENTICE": "अप्रेंटिस",
+      "DEPUTATION": "प्रतिनियुक्ति",
+      "OTHER": "अन्य"
+    },
+    "card": {
+      "organization": "संगठन",
+      "department": "विभाग",
+      "board": "भर्ती बोर्ड",
+      "category": "श्रेणी",
+      "vacancies": "कुल पद",
+      "qualification": "योग्यता",
+      "lastDate": "अंतिम तिथि",
+      "lastUpdated": "अंतिम अपडेट",
+      "viewDetails": "विवरण देखें"
+    },
+    "emptyState": {
+      "title": "अभी कोई प्रकाशित भर्ती उपलब्ध नहीं है।",
+      "description": "भर्ती अधिसूचनाएं बैकएंड डेटाबेस एकीकरण के बाद यहां दिखाई देंगी। आप खोज या फ़िल्टर बदलकर पुनः प्रयास कर सकते हैं।"
+    },
+    "unavailableState": {
+      "title": "भर्ती डेटा सेवा अभी उपलब्ध नहीं है।",
+      "description": "भर्ती API सेवा अभी सक्रिय नहीं है या अस्थायी रूप से अनुपलब्ध है। कृपया कुछ समय बाद पुनः प्रयास करें।"
+    },
+    "errorState": {
+      "title": "भर्ती सूची लोड करने में त्रुटि",
+      "description": "सर्वर से भर्ती विवरण प्राप्त करते समय एक समस्या आई। कृपया पुनः प्रयास करें।"
+    },
+    "detail": {
+      "notFoundTitle": "भर्ती अधिसूचना नहीं मिली",
+      "notFoundDescription": "अनुरोधित भर्ती पृष्ठ उपलब्ध नहीं है या हटा दिया गया है।",
+      "backToJobs": "सभी नौकरियों पर वापस जाएं",
+      "overviewTitle": "भर्ती सारांश",
+      "importantDatesTitle": "महत्वपूर्ण तिथियां",
+      "dates": {
+        "notificationDate": "अधिसूचना जारी तिथि",
+        "applicationStartDate": "आवेदन शुरू",
+        "applicationEndDate": "आवेदन की अंतिम तिथि",
+        "feePaymentLastDate": "शुल्क भुगतान अंतिम तिथि",
+        "correctionWindow": "संशोधन तिथि",
+        "admitCardDate": "प्रवेश पत्र तिथि",
+        "examDate": "परीक्षा तिथि"
+      },
+      "feeTitle": "आवेदन शुल्क",
+      "feeCategory": "श्रेणी",
+      "feeAmount": "शुल्क",
+      "feeNotes": "टिप्पणी",
+      "feeWaived": "निःशुल्क / छूट",
+      "feePaymentModes": "भुगतान माध्यम",
+      "ageLimitTitle": "आयु सीमा",
+      "minimumAge": "न्यूनतम आयु",
+      "maximumAge": "अधिकतम आयु",
+      "ageCalculationDate": "आयु गणना तिथि",
+      "ageRelaxation": "आयु में छूट",
+      "yearsUnit": "वर्ष",
+      "vacancyTitle": "रिक्तियों का विवरण",
+      "vacancyColumns": {
+        "label": "पद / श्रेणी",
+        "total": "कुल पद",
+        "general": "सामान्य",
+        "obc": "OBC",
+        "ews": "EWS",
+        "sc": "SC",
+        "st": "ST",
+        "pwd": "दिव्यांग",
+        "female": "महिला"
+      },
+      "eligibilityTitle": "शैक्षणिक एवं अन्य योग्यता",
+      "eligibilityLabels": {
+        "educationalQualification": "शैक्षणिक योग्यता",
+        "requiredDegree": "आवश्यक डिग्री",
+        "subjectRequirements": "विषय आवश्यकता",
+        "technicalQualification": "तकनीकी योग्यता",
+        "experience": "अनुभव",
+        "nationality": "राष्ट्रीयता",
+        "otherConditions": "अन्य शर्तें"
+      },
+      "selectionProcessTitle": "चयन प्रक्रिया",
+      "examPatternTitle": "परीक्षा पैटर्न",
+      "examPatternColumns": {
+        "stage": "चरण",
+        "subject": "विषय",
+        "questions": "प्रश्न",
+        "maxMarks": "अधिकतम अंक",
+        "duration": "अवधि",
+        "negativeMarking": "नकारात्मक अंकन"
+      },
+      "syllabusTitle": "पाठ्यक्रम (Syllabus)",
+      "syllabusPdfLabel": "आधिकारिक पाठ्यक्रम PDF",
+      "requiredDocumentsTitle": "आवश्यक दस्तावेज़",
+      "importantLinksTitle": "महत्वपूर्ण लिंक",
+      "externalLinkNote": "बाहरी आधिकारिक वेबसाइट लिंक",
+      "links": {
+        "officialNotification": "आधिकारिक अधिसूचना (PDF)",
+        "applyOnline": "ऑनलाइन आवेदन करें",
+        "officialWebsite": "आधिकारिक वेबसाइट",
+        "officialSyllabus": "आधिकारिक पाठ्यक्रम",
+        "unavailable": "लिंक उपलब्ध नहीं"
+      },
+      "instructionsTitle": "महत्वपूर्ण निर्देश",
+      "relatedJobsTitle": "संबंधित भर्तियां",
+      "relatedJobsEmpty": "अभी कोई संबंधित भर्ती उपलब्ध नहीं है।",
+      "shareTitle": "भर्ती साझा करें",
+      "shareCopy": "लिंक कॉपी करें",
+      "shareCopied": "लिंक कॉपी हो गया!",
+      "shareWhatsApp": "WhatsApp",
+      "shareTelegram": "Telegram",
+      "shareNative": "साझा करें"
+    }
+  },
+  "examCommon": {
+    "searchLabel": "परीक्षा या संगठन खोजें",
+    "searchPlaceholder": "परीक्षा नाम, संगठन या भर्ती बोर्ड से खोजें...",
+    "sortOptions": {
+      "published_newest": "नवीनतम प्रकाशित",
+      "published_oldest": "सबसे पहले प्रकाशित",
+      "title_asc": "परीक्षा नाम (A-Z)"
+    },
+    "filterLabels": {
+      "category": "परीक्षा श्रेणी",
+      "organization": "संगठन / बोर्ड",
+      "state": "राज्य",
+      "year": "परीक्षा वर्ष",
+      "type": "प्रकार",
+      "status": "स्थिति"
+    },
+    "relatedTitle": "संबंधित परीक्षा जानकारी",
+    "relatedModules": {
+      "job": "भर्ती अधिसूचना",
+      "result": "परीक्षा परिणाम",
+      "admit_card": "प्रवेश पत्र",
+      "answer_key": "उत्तर कुंजी"
+    },
+    "serviceUnavailableTitle": "परीक्षा डेटा सेवा अभी उपलब्ध नहीं है।",
+    "serviceUnavailableDesc": "संबंधित API सेवा अभी सक्रिय नहीं है या अस्थायी रूप से अनुपलब्ध है। कृपया कुछ समय बाद पुनः प्रयास करें।",
+    "loadErrorTitle": "डेटा लोड करने में त्रुटि",
+    "loadErrorDesc": "सर्वर से विवरण प्राप्त करते समय एक समस्या आई। कृपया पुनः प्रयास करें।"
+  },
+  "resultsModule": {
+    "pageTitle": "परीक्षा परिणाम",
+    "pageDescription": "विभिन्न भर्ती बोर्डों और आयोगों द्वारा घोषित नवीनतम परीक्षा परिणाम, मेरिट सूची और कट-ऑफ अंक।",
+    "emptyTitle": "अभी कोई परीक्षा परिणाम उपलब्ध नहीं है।",
+    "emptyDescription": "बैकएंड परिणाम डेटाबेस एकीकरण के बाद प्रकाशित परिणाम यहां दिखाई देंगे।",
+    "notFoundTitle": "परीक्षा परिणाम नहीं मिला",
+    "notFoundDescription": "अनुरोधित परिणाम पृष्ठ उपलब्ध नहीं है।",
+    "backToList": "सभी परिणामों पर वापस जाएं",
+    "card": {
+      "examYear": "परीक्षा वर्ष",
+      "stage": "चरण",
+      "resultType": "परिणाम प्रकार",
+      "publishedAt": "घोषणा तिथि",
+      "lastUpdated": "अंतिम अपडेट",
+      "checkResult": "परीक्षा परिणाम देखें",
+      "viewDetails": "विवरण देखें"
+    },
+    "statuses": {
+      "UPCOMING": "आगामी",
+      "DECLARED": "परिणाम घोषित",
+      "UPDATED": "अद्यतन",
+      "REVISED": "संशोधित",
+      "ARCHIVED": "संग्रहीत"
+    },
+    "types": {
+      "WRITTEN_RESULT": "लिखित परीक्षा परिणाम",
+      "PRELIMINARY_RESULT": "प्रारंभिक परीक्षा परिणाम",
+      "MAINS_RESULT": "मुख्य परीक्षा परिणाम",
+      "FINAL_RESULT": "अंतिम परिणाम",
+      "MERIT_LIST": "मेरिट लिस्ट",
+      "CUTOFF_MARKS": "कटऑफ अंक",
+      "SCORE_CARD": "स्कोर कार्ड",
+      "DV_LIST": "दस्तावेज़ सत्यापन सूची",
+      "SELECTION_LIST": "चयन सूची"
+    },
+    "detail": {
+      "examInfoTitle": "परीक्षा जानकारी",
+      "summaryTitle": "परिणाम सारांश",
+      "importantDatesTitle": "महत्वपूर्ण तिथियां",
+      "examDate": "परीक्षा तिथि",
+      "declarationDate": "परिणाम घोषणा तिथि",
+      "scoreCardDate": "स्कोर कार्ड तिथि",
+      "dvDate": "दस्तावेज़ सत्यापन तिथि",
+      "accessInstructionsTitle": "परिणाम देखने के निर्देश",
+      "cutoffTitle": "श्रेणी-वार कटऑफ अंक",
+      "cutoffCategory": "श्रेणी",
+      "cutoffMarks": "कटऑफ अंक",
+      "cutoffStage": "चरण",
+      "cutoffNotes": "टिप्पणी",
+      "meritAndDocsTitle": "मेरिट लिस्ट एवं दस्तावेज़",
+      "scoreCardTitle": "स्कोर कार्ड",
+      "importantLinksTitle": "महत्वपूर्ण लिंक",
+      "links": {
+        "checkResult": "परिणाम जांचें",
+        "meritList": "मेरिट लिस्ट डाउनलोड करें",
+        "cutoffPdf": "कटऑफ PDF डाउनलोड करें",
+        "scoreCard": "स्कोर कार्ड देखें",
+        "officialWebsite": "आधिकारिक वेबसाइट",
+        "officialNotification": "आधिकारिक अधिसूचना"
+      }
+    }
+  },
+  "admitCardsModule": {
+    "pageTitle": "नवीनतम एडमिट कार्ड",
+    "pageDescription": "आगामी परीक्षाओं के प्रवेश पत्र, परीक्षा तिथि और परीक्षा शहर सूचनाएं।",
+    "emptyTitle": "अभी कोई एडमिट कार्ड उपलब्ध नहीं है।",
+    "emptyDescription": "बैकएंड डेटाबेस एकीकरण के बाद प्रवेश पत्र सूचनाएं यहां दिखाई देंगी।",
+    "notFoundTitle": "एडमिट कार्ड नहीं मिला",
+    "notFoundDescription": "अनुरोधित एडमिट कार्ड पृष्ठ उपलब्ध नहीं है।",
+    "backToList": "सभी एडमिट कार्ड पर वापस जाएं",
+    "card": {
+      "examYear": "परीक्षा वर्ष",
+      "releaseDate": "जारी तिथि",
+      "examDate": "परीक्षा तिथि",
+      "download": "एडमिट कार्ड डाउनलोड करें",
+      "viewDetails": "विवरण देखें"
+    },
+    "statuses": {
+      "UPCOMING": "आगामी",
+      "RELEASED": "प्रवेश पत्र जारी",
+      "DOWNLOAD_AVAILABLE": "डाउनलोड उपलब्ध",
+      "EXAM_COMPLETED": "परीक्षा संपन्न",
+      "ARCHIVED": "संग्रहीत"
+    },
+    "detail": {
+      "examInfoTitle": "परीक्षा जानकारी",
+      "importantDatesTitle": "महत्वपूर्ण तिथियां एवं समय",
+      "applicationDate": "आवेदन तिथि",
+      "releaseDate": "प्रवेश पत्र जारी तिथि",
+      "examDate": "परीक्षा तिथि",
+      "shiftDetails": "पाली विवरण",
+      "reportingTime": "रिपोर्टिंग समय",
+      "downloadSectionTitle": "एडमिट कार्ड डाउनलोड (बाहरी आधिकारिक लिंक)",
+      "requiredLoginLabel": "आधिकारिक वेबसाइट पर आवश्यक विवरण",
+      "officialPortalDisclaimer": "यह पोर्टल कोई लॉगिन विवरण एकत्र नहीं करता। प्रवेश पत्र केवल संबंधित विभाग की आधिकारिक वेबसाइट से डाउनलोड करें।",
+      "printedDetailsTitle": "प्रवेश पत्र पर जांचने योग्य विवरण",
+      "instructionsTitle": "महत्वपूर्ण परीक्षा निर्देश",
+      "importantLinksTitle": "महत्वपूर्ण लिंक",
+      "links": {
+        "downloadAdmitCard": "एडमिट कार्ड डाउनलोड करें",
+        "examCity": "परीक्षा शहर सूचना",
+        "officialNotification": "आधिकारिक अधिसूचना",
+        "officialWebsite": "आधिकारिक वेबसाइट"
+      }
+    }
+  },
+  "answerKeysModule": {
+    "pageTitle": "नवीनतम उत्तर कुंजी",
+    "pageDescription": "आधिकारिक प्रोविजनल एवं फाइनल उत्तर कुंजी, प्रश्न पत्र और आपत्ति सूचनाएं।",
+    "emptyTitle": "अभी कोई उत्तर कुंजी उपलब्ध नहीं है।",
+    "emptyDescription": "बैकएंड डेटाबेस एकीकरण के बाद उत्तर कुंजी सूचनाएं यहां दिखाई देंगी।",
+    "notFoundTitle": "उत्तर कुंजी नहीं मिली",
+    "notFoundDescription": "अनुरोधित उत्तर कुंजी पृष्ठ उपलब्ध नहीं है।",
+    "backToList": "सभी उत्तर कुंजी पर वापस जाएं",
+    "card": {
+      "examYear": "परीक्षा वर्ष",
+      "stage": "चरण",
+      "publishedAt": "प्रकाशन तिथि",
+      "objectionDeadline": "आपत्ति की अंतिम तिथि",
+      "download": "उत्तर कुंजी डाउनलोड करें",
+      "viewDetails": "विवरण देखें"
+    },
+    "types": {
+      "PROVISIONAL": "प्रोविजनल उत्तर कुंजी",
+      "FINAL": "फाइनल उत्तर कुंजी",
+      "MASTER_QUESTION_PAPER": "मास्टर प्रश्न पत्र",
+      "QUESTION_PAPER_WITH_KEY": "उत्तर कुंजी सहित प्रश्न पत्र",
+      "RESPONSE_SHEET": "रिस्पॉन्स शीट",
+      "REVISED": "संशोधित उत्तर कुंजी"
+    },
+    "statuses": {
+      "UPCOMING": "आगामी",
+      "PROVISIONAL_RELEASED": "प्रोविजनल जारी",
+      "OBJECTION_WINDOW_OPEN": "आपत्ति विंडो खुली",
+      "FINAL_RELEASED": "फाइनल जारी",
+      "ARCHIVED": "संग्रहीत"
+    },
+    "detail": {
+      "examInfoTitle": "परीक्षा एवं उत्तर कुंजी जानकारी",
+      "paperSetsLabel": "उपलब्ध प्रश्न पत्र सेट",
+      "importantDatesTitle": "महत्वपूर्ण तिथियां",
+      "examDate": "परीक्षा तिथि",
+      "provisionalDate": "प्रोविजनल जारी तिथि",
+      "objectionStart": "आपत्ति प्रारंभ तिथि",
+      "objectionEnd": "आपत्ति की अंतिम तिथि",
+      "finalDate": "फाइनल उत्तर कुंजी तिथि",
+      "documentsTitle": "आधिकारिक दस्तावेज़ डाउनलोड",
+      "answerKeyDocs": "उत्तर कुंजी दस्तावेज़",
+      "questionPaperDocs": "प्रश्न पत्र दस्तावेज़",
+      "responseSheetLabel": "रिस्पॉन्स शीट",
+      "objectionTitle": "आपत्ति दर्ज करने की प्रक्रिया",
+      "objectionFeeLabel": "आपत्ति शुल्क",
+      "objectionDocsLabel": "आवश्यक सहायक दस्तावेज़",
+      "raiseObjection": "आपत्ति दर्ज करें",
+      "instructionsTitle": "महत्वपूर्ण निर्देश",
+      "importantLinksTitle": "महत्वपूर्ण लिंक"
+    }
+  },
+  "categoriesModule": {
+    "allCategories": "सभी श्रेणियां",
+    "qualificationPageTitle": "योग्यता के अनुसार नौकरियां",
+    "qualificationPageDescription": "अपनी शैक्षणिक एवं तकनीकी योग्यता के अनुसार सरकारी भर्ती श्रेणियां देखें।",
+    "stateJobsPageTitle": "राज्य के अनुसार नौकरियां",
+    "stateJobsPageDescription": "केंद्र और विभिन्न राज्यों की सरकारी भर्ती श्रेणियां ब्राउज़ करें।",
+    "departmentsPageTitle": "विभाग के अनुसार नौकरियां",
+    "departmentsPageDescription": "प्रमुख सरकारी विभागों और सार्वजनिक उपक्रमों की भर्ती श्रेणियां।",
+    "examsPageTitle": "परीक्षा श्रेणियां",
+    "examsPageDescription": "प्रमुख प्रतियोगी परीक्षाओं के अनुसार भर्ती, परिणाम, प्रवेश पत्र और उत्तर कुंजी देखें।",
+    "employmentTypesTitle": "रोज़गार प्रकार के अनुसार नौकरियां",
+    "relatedCategoriesTitle": "संबंधित श्रेणियां",
+    "subCategoriesTitle": "उप-श्रेणियां",
+    "parentCategoryLabel": "मुख्य श्रेणी",
+    "browseCategory": "श्रेणी देखें",
+    "categoryEmptyContentTitle": "इस श्रेणी में अभी कोई प्रकाशित प्रविष्टि उपलब्ध नहीं है।",
+    "categoryEmptyContentDescription": "बैकएंड डेटाबेस एकीकरण के बाद इस श्रेणी से संबंधित सत्यापित नौकरियां, परिणाम, प्रवेश पत्र और उत्तर कुंजी यहां दिखाई देंगी।",
+    "notFoundTitle": "श्रेणी नहीं मिली",
+    "notFoundDescription": "अनुरोधित श्रेणी उपलब्ध नहीं है।",
+    "backToAll": "सभी श्रेणियों पर वापस जाएं"
+  },
+  "searchModule": {
+    "pageTitle": "उन्नत खोज",
+    "pageDescription": "नौकरियां, परीक्षा परिणाम, प्रवेश पत्र और उत्तर कुंजी एक ही स्थान पर खोजें।",
+    "resultsHeading": "खोज परिणाम",
+    "searchLabel": "पोर्टल पर खोजें",
+    "searchPlaceholder": "पद, परीक्षा नाम, विभाग, संगठन या कीवर्ड लिखें...",
+    "searchButton": "खोजें",
+    "clearButton": "साफ़ करें",
+    "suggestionsLabel": "त्वरित श्रेणी सुझाव",
+    "suggestionsNote": "श्रेणी के अनुसार सीधे ब्राउज़ करने के लिए किसी भी सुझाव को चुनें:",
+    "tabs": {
+      "all": "सभी",
+      "jobs": "नौकरियां",
+      "results": "परिणाम",
+      "admit_cards": "प्रवेश पत्र",
+      "answer_keys": "उत्तर कुंजी"
+    },
+    "filtersTitle": "फ़िल्टर",
+    "activeFiltersLabel": "सक्रिय फ़िल्टर",
+    "removeFilter": "फ़िल्टर हटाएं",
+    "clearAllFilters": "सभी फ़िल्टर साफ करें",
+    "sortLabel": "क्रमबद्ध करें",
+    "sortOptions": {
+      "relevance": "प्रासंगिकता",
+      "published_newest": "नवीनतम पहले",
+      "published_oldest": "पुराने पहले",
+      "title": "नाम (A-Z)"
+    },
+    "noResultsTitle": "कोई परिणाम नहीं मिला",
+    "noResultsDescription": "आपकी खोज या चयनित फ़िल्टर से मेल खाने वाला कोई रिकॉर्ड नहीं मिला। कृपया कीवर्ड या फ़िल्टर बदलकर पुनः प्रयास करें।",
+    "unavailableTitle": "खोज सेवा अभी उपलब्ध नहीं है",
+    "unavailableDescription": "ग्लोबल सर्च API बैकएंड एकीकरण के बाद सक्रिय होगी। तब तक आप श्रेणी पृष्ठों से ब्राउज़ कर सकते हैं।",
+    "errorTitle": "खोज करने में त्रुटि",
+    "errorDescription": "खोज अनुरोध संसाधित करते समय एक समस्या आई। कृपया पुनः प्रयास करें।",
+    "suggestedCategoriesTitle": "सुझाई गई श्रेणियां"
+  }
+}
